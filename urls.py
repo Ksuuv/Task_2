@@ -1,0 +1,7 @@
+base_url = 'https://stellarburgers.education-services.ru/api'
+user_reg_url = '/auth/register'
+login_url = '/auth/login'
+user_info_url = '/auth/user'
+order_url = '/orders'
+all_orders_url = '/orders/all'
+get_ingredients = '/ingredients'
